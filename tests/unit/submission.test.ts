@@ -43,7 +43,7 @@ describe('real WhatsApp handoff', () => {
       expect(result.kind).toBe('handoff');
       const url = new URL(result.url);
       expect(url.hostname).toBe('wa.me');
-      expect(url.pathname).toBe('/77773567132');
+      expect(url.pathname).toBe('/77066307005');
       expect(url.searchParams.get('text')).toContain(
         t(locale).contact.messageIntro,
       );
