@@ -2,8 +2,9 @@ import type { Locale } from '../i18n/locales';
 import { contactTranslations } from '../i18n/contact';
 import { services, serviceIds } from '../data/services';
 
-export const PHONE = '+7 777 356 7132';
-export const WHATSAPP_NUMBER = '77773567132';
+export const PHONE = '+7 706 630 7005';
+export const WHATSAPP_NUMBER = '77066307005';
+export const PHONE_E164 = `+${WHATSAPP_NUMBER}`;
 export interface Enquiry {
   name: string;
   service: string;

@@ -26,11 +26,11 @@ for (const locale of locales) {
           page.locator(`.project-links a[href="${link.url}"]`),
         ).toBeVisible();
     await expect(page.locator('.phone-contact > a')).toHaveText(
-      '+7 777 356 7132',
+      '+7 706 630 7005',
     );
     await expect(page.locator('.contact-copy .button')).toHaveAttribute(
       'href',
-      /https:\/\/wa.me\/77773567132\?text=/,
+      /https:\/\/wa.me\/77066307005\?text=/,
     );
     await expect(page.locator('.enquiry-form')).toContainText(
       t(locale).contact.explanation,
@@ -168,7 +168,7 @@ for (const locale of locales) {
     const href = await page.locator('[data-handoff-link]').getAttribute('href');
     const url = new URL(href!);
     expect(url.hostname).toBe('wa.me');
-    expect(url.pathname).toBe('/77773567132');
+    expect(url.pathname).toBe('/77066307005');
     expect(url.searchParams.get('text')).toContain(
       '<b>QA</b> Жаңа өнім & website, with AI features.',
     );
@@ -316,7 +316,7 @@ test('clipboard copy has a working fallback', async ({ page, context }) => {
     t('en').contact.copied,
   );
   expect(await page.evaluate(() => navigator.clipboard.readText())).toBe(
-    '+7 777 356 7132',
+    '+7 706 630 7005',
   );
 });
 test('case enquiry preselects the matching service', async ({ page }) => {
